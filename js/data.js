@@ -476,16 +476,16 @@ window.SHOP = {
 ]
 },
 {
-"n": "Highland cow buckle",
+"n": "Deep engraved brass buckle",
 "t": "buckle",
-"d": "A shaggy cow, cast in brass tones.",
+"d": "A wild design, engraved deep into brass with a rope edge.",
 "m": [
 "How many, and what should it say?",
 120
 ],
-"id": "highland-cow-buckle",
+"id": "deep-engraved-brass-buckle",
 "i": [
-"highland-cow-buckle.jpg"
+"deep-engraved-brass-buckle.jpg"
 ]
 },
 {
